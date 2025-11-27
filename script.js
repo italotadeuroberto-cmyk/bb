@@ -661,7 +661,7 @@ toggleFixedBottomBtn();
 
 // Redirecionamento para o checkout ao clicar em qualquer botão 'Quero o meu Plano Agora'
 function redirectToCheckout() {
-  window.location.href = 'SEU LINK AQUI'; // Coloque aqui o link do seu checkout
+  window.location.href = 'https://pay.kirvano.com/5a294fda-0751-45a0-a045-c9ee554466e9'; // Coloque aqui o link do seu checkout
 }
 
 // Seleciona todos os botões de checkout
